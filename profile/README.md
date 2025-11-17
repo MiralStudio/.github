@@ -1,4 +1,4 @@
-# 🌟 MiralSoft
+# 🌟 MiralStudio
 
 **We craft tiny digital beings with personality — powered by HCI, playful design and a lot of curiosity.**
 
