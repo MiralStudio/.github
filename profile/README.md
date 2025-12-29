@@ -1,40 +1,24 @@
-# 🌟 MiralStudio
+# OpenArcana
 
-**We craft tiny digital beings with personality — powered by HCI, playful design and a lot of curiosity.**
+**We craft digital souls with code and curiosity.**
 
-MiralStudio is a small indie collective exploring *digital life* and how humans interact with expressive virtual companions.
-We like systems that feel alive, tools that spark creativity, and experiments that blur the line between art and computation.
-
-Our flagship project is **Marionet**, a lightweight, offline-friendly framework for building desktop companions:
-[Marionet](https://github.com/MiralStudio/Marionet)
+OpenArcana currently is a tiny indie collective exploring **Roleplay AI**, **HCI**, and **Digital Companions**.
+We build lightweight tools to make virtual characters feel alive, blending technical standards with artistic expression.
 
 ---
 
-## ✨ What we make
+## 🛠️ Projects
 
-* Interactive systems for virtual companions
-* Marionet framework & its little ecosystem of tools
-* Experiments with behavior, affect, motion, HCI and Live2D
-* Small prototypes that test “what if digital creatures had feelings?”
-
----
-
-## 🌱 Join us!
-
-We’re open to collaborators — developers, designers, animators, writers, or anyone excited about digital life.
-Whether you want to fix a bug, design a feature, craft a motion rig, or build your own companion:
-
-**You’re welcome to join the playground.**
-Open an issue, share an idea, or just say hi!
+* **[Marionet](https://github.com/OpenArcana/Marionet)**
+  A lightweight, offline-friendly framework for desktop companions.
+* **[ArcanaEval](https://github.com/OpenArcana/ArcanaEval)**
+  An automated benchmark tool for testing AI character consistency.
 
 ---
 
-## 📬 Contact
+## Join us
 
-* GitHub: **MiralStudio**
-* Main project: **Marionet**
-* Email: `limesoda0290@gmail.com`
+We are currently a duo, but open to collaborators.
+Whether you are a developer, prompter, or artist, feel free to join our playground.
 
----
-
-### *Made with curiosity and care for small digital souls.*
+* **Email:** `limesoda0290@gmail.com`
